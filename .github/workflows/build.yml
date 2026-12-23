@@ -12,7 +12,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 3d78c7e
+          ref: v2.1-alpha3-515
+          fetch-depth: 0
       - uses: actions/setup-java@v4
         with:
           java-version: '21'
@@ -44,7 +45,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 3d78c7e
+          ref: v2.1-alpha3-515
+          fetch-depth: 0
       - uses: actions/setup-java@v4
         with:
           java-version: '21'
