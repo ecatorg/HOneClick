@@ -1,9 +1,6 @@
 name: Build HOneClick
 
 on:
-  push:
-    branches: [main, "feature/**"]
-  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -14,6 +11,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: 3d78c7e
       - uses: actions/setup-java@v4
         with:
           java-version: '21'
@@ -44,6 +43,8 @@ jobs:
             task: assembleSukisuDebug
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: 3d78c7e
       - uses: actions/setup-java@v4
         with:
           java-version: '21'
